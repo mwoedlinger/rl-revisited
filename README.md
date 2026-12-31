@@ -1,5 +1,9 @@
 # Reinforcement Learning, Revisited
 
+[![Open the web app](https://img.shields.io/badge/web_app-open_online-c8321f?style=for-the-badge)](https://mwoedlinger.github.io/rl-revisited/)
+
+**Interactive course:** <https://mwoedlinger.github.io/rl-revisited/>
+
 A compact Kindle book: a Sutton and Barto refresher, the modern deep RL toolbox, a general
 approach to building game bots, and LLM post-training up to the end of 2026.
 
@@ -33,8 +37,9 @@ Text is in `book/`, figures in `figures.py`, and the experiments behind them in 
 
 ## Interactive course
 
-Open `app/index.html` in a browser. No server, build step or internet connection is needed.
+Use it online at <https://mwoedlinger.github.io/rl-revisited/>, or open `app/index.html` in a browser. No server, build step or internet connection is needed.
 
+- `.github/workflows/pages.yml` publishes `app/` to GitHub Pages on every push that changes it.
 - `build_app.py` turns the chapters into `app/content.js`. Run `.venv/bin/python build_app.py` after editing a chapter.
 - `app/js/labs1.js` to `labs3.js` hold the experiments, `arena.js` the football game, `nn.js` the small networks.
 - `app/js/exercises.js` and `derivations.js` hold the exercises and the step-by-step derivations.
