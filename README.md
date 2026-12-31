@@ -2,7 +2,7 @@
 
 [![Open the web app](https://img.shields.io/badge/web_app-open_online-c8321f?style=for-the-badge)](https://mwoedlinger.github.io/rl-revisited/)
 
-**Interactive course:** <https://mwoedlinger.github.io/rl-revisited/>
+**TL;DR:** This is a web app and accompanying ebook that I created as a refresher on RL. It is designed for someone who has taken a course in RL based on Sutton and Barto's textbook and wants to catch up on recent developments (with some extra sections on building game bots, since I'm participating in a competition with friends).
 
 A compact Kindle book: a Sutton and Barto refresher, the modern deep RL toolbox, a general
 approach to building game bots, and LLM post-training up to the end of 2026.
